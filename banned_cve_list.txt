@@ -1,0 +1,67 @@
+Sony
+    Tokyo 2024 XAV-AX5500 (4)
+        CVE-2024-23922 – Insufficient Firmware Update Validation Remote Code Execution
+        CVE-2024-23934 – WMV/ASF Parsing Stack-based Buffer Overflow Remote Code Execution
+        CVE-2024-23972 – USB Configuration Descriptor Buffer Overflow Remote Code Execution
+        CVE-2024-23933 – CarPlay TLV Stack-based Buffer Overflow Remote Code Execution
+
+    Tokyo 2025 XAV-AX8500 (6)
+        CVE-2025-5475 – Bluetooth Packet Handling Integer Overflow Remote Code Execution
+        CVE-2025-5478 – Bluetooth SDP Protocol Integer Overflow Remote Code Execution
+        CVE-2025-5477 – Bluetooth L2CAP Protocol Heap-based Buffer Overflow Remote Code Execution
+        CVE-2025-5479 – Bluetooth AVCTP Protocol Heap-based Buffer Overflow Remote Code Execution
+        CVE-2025-5476 – Bluetooth Improper Isolation Authentication Bypass
+        CVE-2025-5820 – Bluetooth ERTM Channel Authentication Bypass
+
+Alpine
+    Tokyo 2024 Halo9 iLX-F509 (7)
+        CVE-2024-23923 – prh_l2_sar_data_ind Use-After-Free Remote Code Execution
+        CVE-2024-23961 – UPDM_wemCmdUpdFSpeDecomp Command Injection Remote Code Execution
+        CVE-2024-23935 – DecodeUTF7 Stack-based Buffer Overflow Remote Code Execution
+        CVE-2024-23963 – PBAP_DecodeVCARD Stack-based Buffer Overflow Remote Code Execution
+        CVE-2024-23962 – DLT Interface Missing Authentication Information Disclosure
+        CVE-2024-23924 – UPDM_wemCmdCreatSHA256Hash Command Injection Remote Code Execution
+        CVE-2024-23960 – Improper Verification of Cryptographic Signature
+
+    Tokyo 2025 iLX-507 (7)
+        CVE-2025-8477 – vCard Parsing Stack-based Buffer Overflow Remote Code Execution
+        CVE-2025-8476 – TIDAL Improper Certificate Validation Remote Code Execution
+        CVE-2025-8473 – UPDM_wstpCBCUpdStart Command Injection Remote Code Execution
+        CVE-2025-8475 – AVRCP Stack-based Buffer Overflow Remote Code Execution
+        CVE-2025-8472 – vCard Parsing Stack-based Buffer Overflow Remote Code Execution
+        CVE-2025-8474 – CarPlay Stack-based Buffer Overflow Code Execution
+        CVE-2025-8480 – Command Injection Remote Code Execution
+
+Kenwood DMX958XR
+    Tokyo 2025 (8)
+        CVE-2025-8651 – JKWifiService Command Injection Remote Code Execution
+        CVE-2025-8653 – JKRadioService Stack-based Buffer Overflow Remote Code Execution
+        CVE-2025-8655 – libSystemLib Command Injection Remote Code Execution
+        CVE-2025-8654 – ReadMVGImage Command Injection Remote Code Execution
+        CVE-2025-8650 – libSystemLib Command Injection Remote Code Execution
+        CVE-2025-8656 – Protection Mechanism Failure Software Downgrade
+        CVE-2025-8652 – JKWifiService Command Injection Remote Code Execution
+        CVE-2025-8649 – JKWifiService Command Injection Remote Code Execution
+
+    Non-P2O (21)
+        CVE-2025-8645 – Firmware Update Command Injection
+        CVE-2025-8648 – Firmware Update Command Injection
+        CVE-2025-8644 – Firmware Update Command Injection
+        CVE-2025-8636 – Firmware Update Command Injection
+        CVE-2025-8634 – Firmware Update Command Injection
+        CVE-2025-8635 – Firmware Update Command Injection
+        CVE-2025-8646 – Firmware Update Command Injection
+        CVE-2025-8647 – Firmware Update Command Injection
+        CVE-2025-8639 – Firmware Update Command Injection
+        CVE-2025-8640 – Firmware Update Command Injection
+        CVE-2025-8629 – Firmware Update Command Injection
+        CVE-2025-8641 – Firmware Update Command Injection
+        CVE-2025-8632 – Firmware Update Command Injection
+        CVE-2025-8631 – Firmware Update Command Injection
+        CVE-2025-8638 – Firmware Update Command Injection
+        CVE-2025-8637 – Firmware Update Command Injection
+        CVE-2025-8633 – Firmware Update Command Injection
+        CVE-2025-8630 – Firmware Update Command Injection
+        CVE-2025-8643 – Firmware Update Command Injection
+        CVE-2025-8628 – Firmware Update Command Injection
+        CVE-2025-8642 – Firmware Update Command Injection
